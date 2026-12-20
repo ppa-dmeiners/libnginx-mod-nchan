@@ -1,3 +1,9 @@
+libnginx-mod-nchan (1:1.3.7+dfsg-4+ubuntu26.04.1+deb.meiners.net+1.30.9) resolute; urgency=medium
+
+  * New upstream version 1.30.9
+
+ -- David Meiners <david@meiners.net>  Sun, 20 Dec 2026 01:18:01 +0000
+
 libnginx-mod-nchan (1:1.3.7+dfsg-4+ubuntu26.04.1+deb.meiners.net+1.30.8) resolute; urgency=medium
 
   * New upstream version 1.30.8
